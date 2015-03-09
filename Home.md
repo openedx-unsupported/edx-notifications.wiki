@@ -15,4 +15,5 @@
 ## How To's
 * How to publish Notifications
 * How to add new Notification Types and Renderers
+* How to add new User Scope Resolvers
 
