@@ -8,7 +8,7 @@ Welcome to the edx-notifications wiki!
 * Messages and Message Types
 * Links and Link Resolvers
 * Channels and Renderers
-* UserScopes and Scope Resolvers
+* User Scopes and Scope Resolvers
 * Timed Notifications
 * Refresh Watchers
 
