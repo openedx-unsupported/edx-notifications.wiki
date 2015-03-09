@@ -1,6 +1,4 @@
-Welcome to the edx-notifications wiki!
-
-* Overview
+# Overview
 
 ## Server Components
 
