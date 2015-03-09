@@ -6,8 +6,9 @@ Welcome to the edx-notifications wiki!
 
 * Integrating into edX's LMS and Studio applications
 * Messages and Message Types
+* Links and Link Resolvers
 * Channels and Renderers
-* UserScopes and ScopeResolvers
+* UserScopes and Scope Resolvers
 * Timed Notifications
 * Refresh Watchers
 
