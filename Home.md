@@ -2,7 +2,7 @@ Welcome to the edx-notifications wiki!
 
 * Overview
 
-## Server components
+## Server Components
 
 * Integrating into edX's LMS and Studio applications
 * Messages and Message Types
@@ -11,7 +11,7 @@ Welcome to the edx-notifications wiki!
 * Timed Notifications
 * Refresh Watchers
 
-## Client components
+## Client Components
 
 ## How To's
 
