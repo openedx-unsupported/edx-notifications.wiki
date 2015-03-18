@@ -17,3 +17,5 @@
 * How to add new Notification Types and Renderers
 * How to add new User Scope Resolvers
 
+## Open edX defined triggers, MessageTypes, and Message payload schemas
+
