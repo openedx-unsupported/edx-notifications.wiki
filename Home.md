@@ -21,7 +21,8 @@
 
 ## How To's
 
-* Integrating into edX's LMS and Studio applications
+* How to use the testserver for development and experimentation
+* How to integrate edx-notifications into edX's LMS and Studio applications
 * How to publish Notifications of an existing Notification Type
 * How to add new Notification Types and Renderers
 * How to add new User Scope Resolvers
