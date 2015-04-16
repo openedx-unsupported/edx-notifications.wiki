@@ -1,19 +1,28 @@
 ## Overview
 
-## Server Components
+## Concepts and Architecture
 
-* Integrating into edX's LMS and Studio applications
-* Messages and Message Types
+* Notification Taxonomy
+* Message Types and Notification Messages
+* Notification Store Providers
 * Click Links and Link Resolvers
-* Channels and Renderers
-* User Scopes and Scope Resolvers
+* Notification Channels
+* Notification Renderers
+* User Scopes and User Scope Resolvers
 * Timed Notifications
-* Refresh Watchers
+* Notification Digests
 
 ## Client Components
 
+* Use of Backbone
+* NotificationCounter
+* NotificationPane
+* Refresh Watchers
+
 ## How To's
-* How to publish Notifications
+
+* Integrating into edX's LMS and Studio applications
+* How to publish Notifications of an existing Notification Type
 * How to add new Notification Types and Renderers
 * How to add new User Scope Resolvers
 
