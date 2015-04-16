@@ -4,6 +4,7 @@
 
 * Notification Taxonomy
 * Message Types and Notification Messages
+* Notification Namespaces
 * Notification Store Providers
 * Click Links and Link Resolvers
 * Notification Channels
